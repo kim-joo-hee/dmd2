@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>빨간 열매를 모으는 여우</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200..900&display=swap" rel="stylesheet">
+<style>
+
+html {
+  font-family: "Noto Serif KR", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+	body,h1,img,div{margin: 0px; padding: 0px}
+	h1,p{width: 800px; margin: auto; font-size: 1rem;}
+.fox {
+    background-image: url('walk2.gif'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1430px; 
+    height: 1590px; 
+    display: block; 
+    margin: auto; 
+    
+}
+.black{background-color:black; height:1500px}
+.white{background-color:white; height:1500px}
+.title{
+	font-size: 5rem;
+	position: absolute;
+	left:300px;
+	top: 200px;
+	color: white;
+
+}
+.name{
+	font-size: 2rem;
+	position: absolute;
+	left:313px;
+	top: 350px;
+	color: white;
+
+}
+.p1{color: white; width: 400px; padding:300px;font-size: 1rem;}
+.p2{font-size: 2rem; color: yellow;}
+.p3{width: 400px; padding:300px; 
+	position:absolute;top:799px; left: 588px; font-size: 1rem;}
+.p4{width: 400px; padding:300px; 
+	position:absolute;top:151px; left: 186px; font-size: 1rem;}
+.p5{width: 400px; padding:300px; 
+	position:absolute;top:-418px; left: 764px; font-size: 1rem;}
+.p6{
+    font-size: 1.2rem;
+	color: white;
+	padding:300px; 
+	width: 400px;
+	position:absolute;top:-300px; left: 122px;}
+.p7{
+    font-size: 1.4rem;
+	color: white;
+	padding:300px; 
+	width: 400px;
+	position:absolute;top:104px; left: 728px;}
+.p8{
+    font-size: 1.5rem;
+	color: yellow;
+	padding:300px; 
+	width: 400px;
+	position:absolute;top:156px; left: 728px;}
+.p9{
+    font-size: 1.4rem;
+	color: white;
+	padding:300px; 
+	width: 400px;
+	position:absolute;top:585px; left: 107px;}
+.p10{
+    font-size: 1.5rem;
+	color: yellow;
+	padding:300px; 
+	width: 400px;
+	position:absolute;top:645px; left: 99px;}
+
+
+
+
+
+
+section{position: relative;}
+
+.foot{width: 100px;
+	height: 100px;
+	position: absolute;
+	left: 700px;
+	top: 40px;
+
+}
+.foot1{width: 100px;
+	height: 100px;
+	position: absolute;
+	left: 900px;
+	top: 173px;
+
+}
+.foot2{width: 100px;
+	height: 100px;
+	position: absolute;
+	left: 700px;
+	top: 418px;
+
+}
+.foot3{width: 100px;
+	height: 100px;
+	position: absolute;
+	left: 900px;
+	top: 600px;
+
+}
+.foot4{width: 100px;
+	height: 100px;
+	position: absolute;
+	left: 700px;
+	top: 800px;
+
+}
+.foot5{width: 100px;
+	height: 100px;
+	position: absolute;
+	left: 900px;
+	top: 1050px;
+
+}
+.foot6{width: 100px;
+	height: 100px;
+	position: absolute;
+	left: 700px;
+	top: 800px;
+
+}
+.dong {
+    background-image: url('dong.png'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1730px; 
+    height: 1110px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+}
+.grad{width:1430px;
+height: 300px;
+top:1291px;
+position: absolute;}
+header{position: relative;}
+
+.foxx{width: 200px;
+	height: 200px;
+	position: absolute;
+	left: 422px;
+	top: 641px;
+
+}
+.seek {
+    background-image: url('seek3.jpg'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1730px; 
+    height: 1590px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 1186px;
+
+}
+.back {
+    padding: 300px;
+    position: absolute;
+
+}
+.eye {
+    background-image: url('eye.png'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1730px; 
+    height: 1590px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 2469px;
+    z-index: 10;
+
+}
+.blue {
+    background-image: url('blue1.png'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1730px; 
+    height: 1286px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 3814px;
+    z-index: 1;
+
+}
+.berry {
+    background-image: url('berry11.png'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1730px; 
+    height: 1357px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 5091px;
+    z-index: 10;
+
+}
+.bac{
+    background-image: url('background.png'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1730px; 
+    height: 1012px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 6333px;
+    z-index: 10;
+
+}
+.be{
+    background-image: url('be.png'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1730px; 
+    height: 1357px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 6333px;
+    z-index: 11;
+
+}
+.whiteback{
+    background-image: url('white.png'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1730px; 
+    height: 1046px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 7248px;
+    z-index: 11;
+
+}
+.sky{
+    background-image: url('sky2.png'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1730px; 
+    height: 2015px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 8297px;
+    z-index: 11;
+
+}
+.b{background-image: url('bb.png'); /* 파일명을 1.png로 변경 */
+    background-size: cover; 
+    width: 1495px; 
+    height: 260px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 13559px;
+    z-index: 30;
+left: 152px;}
+ .flex{display: flex;gap: 30px;}
+</style>
+	
+</head>
+<body>
+	<nav></nav>
+	<header class= "black">
+	<div class=fox>
+		
+		<div class="title">빨간 열매를 모으는 여우</div>
+		<div class="name">글/디자인 김주희</div>
+		<img src="grad.png" class=grad >
+
+	</div>
+	</header>
+	<section class= "black">
+	<div>
+		<p class= "p1">옛날 옛날에,숲 속에는 여우들이 모여 사는 마을이 있었어요. 그 숲에는 빨간 열매가 아주 귀하게 열리기 때문에 누구나 봄이 오면 붉은 열매를 찾아 여기저기 뛰어다녔어요.</p>
+		<p class= "p1">그중에서도 가장 부지런한 여우가 있었어요. 그 여우는 아침 일찍 일어나 남들보다 먼저 열매를 따러 갔어요.</p>
+	</div>
+		 <img src="foot7.png" class="foot"> 
+		 <img src="foot7.png" class="foot1">
+		  <img src="foot7.png" class="foot2">
+		  <img src="foot7.png" class="foot3">
+		  <img src="foot7.png" class="foot4">
+		   <img src="foot7.png" class="foot5">
+		   <img src="foot7.png" class="foot6">
+
+	
+	</section>
+	<section class="dong">
+	<div>
+		<p class="p2">“빨간 열매는 귀해. 많이 모아서 동굴에 숨겨 놓을거야!”</p>
+		<img src="foxx.png" class="foxx">
+	</div>
+	</section>
+	<section >
+	<div class="back">
+		<p class=p3>여우는 하루 종일 뛰어다니며 열매를 모았어요. 작은 굴 속에는 반짝이는 붉은 열매가 점점 쌓였죠 밤이 되면 여우는 그 열매들을 바라보며 뿌듯해했어요.</p>
+	</div>
+	</section>
+	<section>
+	<div class="seek">
+		
+	</div>
+	</section>
+	<section>
+	<div class="eye">
+		<p class=p4>그래도 여우는 멈추지 않았어요. 다른 여우들이 부러워하는 눈빛이 너무 달콤했기 때문이에요.</p>
+
+	</div>
+	</section>
+	<section>
+	<div class="blue">
+		<p class=p5>그러던 어느 날, 여우는 우연히 다른 숲에 놀러 갔어요. 그곳에는 빨간 열매가 나무마다 주렁주렁 열려 있었어요.하지만 놀랍게도, 아무도 따지 않았어요! </p>
+	</div>
+	</section>
+	<section>
+	<div class="berry">
+		<p class=p6>대신 그 숲의 여우들은 자신의 동굴 앞에 잔뜩 열려 있었던 파란 열매를 소중히 아꼈어요.</p>
+			<p class="p7">여우는 물었어요</p>
+		<p class="p8">“빨간 열매가 이렇게 많은데, 왜 아무도 안 따요?”</p>
+		<p class=p9>그 숲의 여우가 웃으며 대답했어요.</p>
+		<p class=p10>“그건 너무 써서 아무도 안 먹어. 우린 파란 열매가 제일 맛있다고 생각해.”</p>
+		
+	</div>
+	</section>
+	<section>
+	<div class="bac">
+        <img src="be.png" style="
+    width: 559px; 
+    height: 535px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 100px;
+    z-index: 20;
+    left: 300px;">
+
+		<p style="
+	font-size: 1.3rem;
+	color: white;
+	padding:300px; 
+	width: 400px;
+	position:absolute;top:39px;
+	height: 400px; 
+	left: 728px;">
+여우는 멍하니 서 있었어요. “빨간 열매는 우리숲에선 귀한데... 이곳에선 그렇지 않네?”</p>
+	 </div>
+	</section>
+	<section>
+	<div class=whiteback>
+		<p style="
+	font-size: 1.3rem;
+	
+	padding:300px; 
+	width: 400px;
+	position:absolute;top:39px;
+	height: 400px; 
+	left: 406px;
+	z-index: 30;">그제야 여우는 알게 되었어요. 빨간 열매가 귀한 이유는, 모두가 그렇게 믿었기 때문이라는 걸요. 어느 누구도 ‘왜’라고 묻지 않았던 거예요.</p>
+		<img src="why.png" style="
+    width: 933px; 
+    height: 535px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 100px;
+    z-index: 20;
+    left: 430px;">
+
+	</div>
+    </section>
+	<section>
+	<div class=sky>
+		<p style="
+	font-size: 1.3rem;
+	
+	padding:300px; 
+	width: 400px;
+	position:absolute;
+	top:-253px;
+	height: 400px; 
+	left: 866px;
+	z-index: 30;">
+그날 이후 여우는 열매를 모으지 않았어요.대신 천천히 주변을 돌아다니며 직접 맛을 보았죠.달콤한 열매, 시큼한 열매, 향긋한 열매…그중에서 여우가 가장 좋아한 건, 작은 노란 열매였어요.</p>
+<p
+style="
+	font-size: 1.3rem;
+	
+	padding:300px; 
+	width: 400px;
+	position:absolute;
+	top:45px;
+	height: 400px; 
+	left: 398px;
+	z-index: 30;">누구도 귀하게 여기지 않던 그 열매가 여우의 혀에는 세상에서 제일 맛있었거든요.</p>
+<p
+style="
+	font-size: 1.3rem;
+	
+	padding:300px; 
+	width: 400px;
+	position:absolute;
+	top:1779px;
+	height: 400px; 
+	left:  -3px;;
+	z-index: 30;">그 뒤로 여우는 남의 눈이 아닌 자기 마음으로 숲을 바라보며 살았답니다.</p>
+		<img src="lemon.png" style="
+    width: 1585px; 
+    height: 1238px; 
+    display: block; 
+    margin: auto; 
+    position: absolute;
+    top: 100px;
+    z-index: 20;
+    left: 81px;">
+
+
+	</div>
+	</section>
+	
+	<footer class=b>
+	<div class=flex>
+
+		
+	</div>
+	</footer>
+
+</body>
+</html>
